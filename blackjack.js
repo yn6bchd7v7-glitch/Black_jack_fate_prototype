@@ -1,0 +1,2 @@
+export function makeDeck(){const suits=['♠','♥','♦','♣'],ranks=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];const d=suits.flatMap(s=>ranks.map(r=>({suit:s,rank:r})));for(let i=d.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[d[i],d[j]]=[d[j],d[i]];}return d;}
+export function score(hand){let total=0,aces=0;for(const c of hand){if(c.rank==='A'){total+=11;aces++;}else if(['K','Q','J'].includes(c.rank))total+=10;else total+=Number(c.rank);}while(total>21&&aces){total-=10;aces--;}return total;}

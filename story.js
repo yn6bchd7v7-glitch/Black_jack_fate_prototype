@@ -1,0 +1,1 @@
+export function line(result, round){const opening=['「焦らずに。カードはまだ残っているわ。」','「運だけでは勝てない。それを見せて。」','「次の一枚が、流れを変えるかもしれない。」'];if(result==='win')return '「見事ね。あなたの判断、少し見直したわ。」';if(result==='lose')return '「今回は私の勝ちね。でも、まだ終わりではないわ。」';if(result==='draw')return '「引き分けね。次こそ決着をつけましょう。」';return opening[(round-1)%opening.length];}

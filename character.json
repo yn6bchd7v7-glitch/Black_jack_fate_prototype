@@ -1,0 +1,14 @@
+{
+  "id": "character_001",
+  "name": "仮キャラクター",
+  "description": "ここは好きなキャラクター設定に変更するためのテンプレートです。",
+  "personality": ["冷静", "負けず嫌い"],
+  "stats": {"affection": 0, "respect": 0, "caution": 0},
+  "dialogue": {
+    "opening": "さあ、始めましょう。",
+    "win": "見事ね。",
+    "lose": "今回は私の勝ちね。",
+    "draw": "引き分けね。"
+  },
+  "images": {"normal": "normal.png", "happy": "happy.png", "sad": "sad.png"}
+}
